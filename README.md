@@ -3,7 +3,7 @@
 Arduino-based parking system with entry/exit detection, a servo gate
 and a 7-segment display showing available slots.
 
-![Project setup](project.jpg)
+![Project setup]()
 
 ## Features
 - Detects entry and exit from the order in which two sensors trigger
